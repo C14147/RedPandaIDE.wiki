@@ -33,6 +33,7 @@ Test compiler: MinGW-w64 GCC 15.1.0 64-bit
 |Create New File(Default)|3870 ms|1240 ms|68 %|
 
 **Abnormal data**: No File>Growth Percentage. Reason unknown.
+
 ----------------
 ## Summary
 Qt6 has brought good performance improvements to the software, but at the cost of being too bulky. That's also why we need to treat files using Qt6 as a separate version: **it goes against the original intention of lightweight.**
